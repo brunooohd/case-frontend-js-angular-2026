@@ -1,0 +1,36 @@
+/* TODO [Nível 2 - CSS]: Definir variáveis CSS em :root (cores, espaçamentos, bordas) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  background-color: #f6f7f9;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* TODO [Nível 1 - CSS]: Estruturar .topo e #form-item com Flexbox, espaçamento e estados :hover / :focus-visible */
+.topo {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 1.5rem;
+}
+
+/* TODO [Nível 2 - CSS]: Transformar .lista-itens em CSS Grid responsivo para cards */
+.lista-itens {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+/* TODO [Nível 1 - CSS]: Adicionar media query (@media) para adaptar o layout em telas menores */
+/* TODO [Nível 3 - CSS]: Garantir quebra/truncamento seguro para títulos longos sem estourar o card */

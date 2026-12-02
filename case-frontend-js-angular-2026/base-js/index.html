@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Frontend — Catálogo / Tarefas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TODO [Nível 1 - HTML]: Refinar semântica (header, main, section) e acessibilidade do formulário -->
+  <header class="topo">
+    <h1>Painel de Atividades</h1>
+  </header>
+
+  <main class="container">
+    <section class="cadastro" aria-label="Nova atividade">
+      <form id="form-item">
+        <label for="titulo-item">Título</label>
+        <input id="titulo-item" name="titulo" type="text" placeholder="Ex.: Revisar PR do checkout" />
+
+        <!-- TODO [Nível 2 - HTML]: Adicionar campo de categoria (ex.: frontend, backend, design) e valor/horas -->
+
+        <button type="submit">Adicionar</button>
+      </form>
+      <p id="mensagem-feedback" class="feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="controles" aria-label="Filtros">
+      <!-- TODO [Nível 2 - HTML]: Adicionar input de busca e select de categoria -->
+      <!-- TODO [Nível 3 - HTML]: Adicionar botão ou ação para recarregar dados assíncronos -->
+    </section>
+
+    <section class="resumo" aria-label="Resumo">
+      <!-- TODO [Nível 2 - HTML]: Exibir contador de itens filtrados e total calculado via reduce -->
+      <!-- TODO [Nível 3 - HTML]: Exibir indicador de carregamento e mensagem de erro quando aplicável -->
+    </section>
+
+    <section aria-label="Lista de atividades">
+      <ul id="lista-itens" class="lista-itens"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
