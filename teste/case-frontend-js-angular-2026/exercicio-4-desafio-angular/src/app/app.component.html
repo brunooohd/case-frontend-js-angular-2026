@@ -1,0 +1,20 @@
+<main class="container">
+  <header class="controls">
+    <button type="button" class="btn-pink" (click)="addCountdown()">
+      Add countdown
+    </button>
+    <button type="button" class="btn-blue" (click)="addCurrentTime()">
+      Add Current Time
+    </button>
+  </header>
+
+  <section class="board">
+    @for (item of items; track item.id) {
+      @if (item.type === 'countdown') {
+        <app-countdown-label [id]="item.id" (remove)="removeItem($event)" />
+      } @else {
+        <app-clock-label [id]="item.id" (remove)="removeItem($event)" />
+      }
+    }
+  </section>
+</main>
